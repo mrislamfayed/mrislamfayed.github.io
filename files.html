@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الملفات — Top One English</title>
+<meta name="description" content="مذكرات وملخصات ومراجعات PDF لطلاب الإعدادي، مرتبة بالصف والترم.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Top One English">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="الملفات — Top One English">
+<meta property="og:description" content="مذكرات وملخصات ومراجعات PDF لطلاب الإعدادي، مرتبة بالصف والترم.">
+<meta property="og:url" content="https://mrislamfayed.github.io/files.html">
+<meta property="og:image" content="https://mrislamfayed.github.io/assets/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Top One English — مستر إسلام فايد">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="الملفات — Top One English">
+<meta name="twitter:description" content="مذكرات وملخصات ومراجعات PDF لطلاب الإعدادي، مرتبة بالصف والترم.">
+<meta name="twitter:image" content="https://mrislamfayed.github.io/assets/og-cover.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <div class="mark">T1E</div>
+      <div class="brand-txt"><div class="top">Top One</div><div class="bot">English</div></div>
+      <div class="brand-sep"></div>
+      <div class="brand-name">Mr. Islam Fayed</div>
+    </a>
+    <nav class="links">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">عنّي</a>
+      <a href="files.html" class="on">الملفات</a>
+      <a href="booking.html">احجز حصة</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm" href="booking.html">احجز حصة</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="page-head">
+  <div class="wrap">
+    <div class="eyebrow">مكتبة الملفات</div>
+    <h1>ملفات PDF مرتبة بالصف والترم</h1>
+    <p class="lead">مذكرات وملخصات وتدريبات ومراجعات، مقسومة على وحدات المنهج. اختار الصف والترم والنوع، وهتلاقي اللي محتاجه في ثانية.</p>
+    <div class="notice" id="notice">
+      <span class="chip chip-live">متاح</span>
+      <div><b>ملفات الترم الأول نزلت.</b> ملخصات القواعد وملخصات القصة للصفوف الثلاثة، ونماذج الدمج الاسترشادية للصفوف الستة الابتدائية والثلاثة الإعدادية، تحميل مباشر من الكروت تحت. ملفات الترم الثاني قريباً.</div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:44px">
+  <div class="wrap">
+    <div class="filters">
+      <div class="fgroup" data-key="grade">
+        <span class="lbl">الصف</span>
+        <button class="fchip on" data-val="all" type="button">كل الصفوف</button>
+        <button class="fchip" data-val="1" type="button">أولى إعدادي</button>
+        <button class="fchip" data-val="2" type="button">تانية إعدادي</button>
+        <button class="fchip" data-val="3" type="button">تالتة إعدادي</button>
+        <button class="fchip" data-val="p1" type="button">أولى ابتدائي</button>
+        <button class="fchip" data-val="p2" type="button">تانية ابتدائي</button>
+        <button class="fchip" data-val="p3" type="button">تالتة ابتدائي</button>
+        <button class="fchip" data-val="p4" type="button">رابعة ابتدائي</button>
+        <button class="fchip" data-val="p5" type="button">خامسة ابتدائي</button>
+        <button class="fchip" data-val="p6" type="button">سادسة ابتدائي</button>
+      </div>
+      <div class="fgroup" data-key="term">
+        <span class="lbl">الترم</span>
+        <button class="fchip on" data-val="all" type="button">الترمين</button>
+        <button class="fchip" data-val="1" type="button">الأول</button>
+        <button class="fchip" data-val="2" type="button">الثاني</button>
+      </div>
+      <div class="fgroup" data-key="type">
+        <span class="lbl">النوع</span>
+        <button class="fchip on" data-val="all" type="button">الكل</button>
+        <button class="fchip" data-val="summary" type="button">ملخصات القواعد</button>
+        <button class="fchip" data-val="story" type="button">ملخصات القصة</button>
+        <button class="fchip" data-val="revision" type="button">مراجعات</button>
+        <button class="fchip" data-val="guide" type="button">نماذج استرشادية</button>
+        <button class="fchip" data-val="night" type="button">مراجعات ليلة الامتحان</button>
+      </div>
+    </div>
+
+    <div class="count">عدد الملفات الظاهرة: <b id="count">27</b></div>
+
+    <div class="file-grid" id="grid">
+        <div class="file" data-grade="1" data-term="1" data-type="summary">
+          <div class="thumb">
+            <span class="pill">PDF · قواعد</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/prep-1-front.jpg" alt="ملخص القواعد — أولى إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>ملخص القواعد — أولى إعدادي</h4>
+            <div class="meta">الترم الأول · ملخصات القواعد · <span class="ltr">24</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">4.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/prep1-grammar-summary-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="1" data-term="1" data-type="story">
+          <div class="thumb">
+            <span class="pill">PDF · قصة</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/prep-1-front.jpg" alt="ملخص القصة — أولى إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>ملخص القصة — أولى إعدادي</h4>
+            <div class="meta">الترم الأول · ملخصات القصة · <span class="ltr">36</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">5.6 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/prep1-story-summary-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="1" data-term="2" data-type="revision">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF</span>
+            <div class="sheet"><div class="t">Top One English</div><div class="bars"><span></span><span></span><span></span></div><div class="r">PREP 1</div></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة نهاية الترم — أولى إعدادي</h4>
+            <div class="meta">الترم الثاني · مراجعات · <span class="ltr">PDF</span></div>
+            <div class="row"><span class="chip" style="position:static">نموذج</span><a class="dl dl-off" href="#notice">قريباً</a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="2" data-term="1" data-type="summary">
+          <div class="thumb">
+            <span class="pill">PDF · قواعد</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/prep-2-front.jpg" alt="ملخص القواعد — تانية إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>ملخص القواعد — تانية إعدادي</h4>
+            <div class="meta">الترم الأول · ملخصات القواعد · <span class="ltr">24</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">4.0 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/prep2-grammar-summary-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="2" data-term="1" data-type="story">
+          <div class="thumb">
+            <span class="pill">PDF · قصة</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/prep-2-front.jpg" alt="ملخص القصة — تانية إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>ملخص القصة — تانية إعدادي</h4>
+            <div class="meta">الترم الأول · ملخصات القصة · <span class="ltr">32</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">5.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/prep2-story-summary-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="2" data-term="2" data-type="revision">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF</span>
+            <div class="sheet"><div class="t">Top One English</div><div class="bars"><span></span><span></span><span></span></div><div class="r">PREP 2</div></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة نهاية الترم — تانية إعدادي</h4>
+            <div class="meta">الترم الثاني · مراجعات · <span class="ltr">PDF</span></div>
+            <div class="row"><span class="chip" style="position:static">نموذج</span><a class="dl dl-off" href="#notice">قريباً</a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="3" data-term="1" data-type="summary">
+          <div class="thumb">
+            <span class="pill">PDF · قواعد</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/prep-3-front.jpg" alt="ملخص القواعد — تالتة إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>ملخص القواعد — تالتة إعدادي</h4>
+            <div class="meta">الترم الأول · ملخصات القواعد · <span class="ltr">31</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">4.7 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/prep3-grammar-summary-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="3" data-term="1" data-type="story">
+          <div class="thumb">
+            <span class="pill">PDF · قصة</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/prep-3-front.jpg" alt="ملخص القصة — تالتة إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>ملخص القصة — تالتة إعدادي</h4>
+            <div class="meta">الترم الأول · ملخصات القصة · <span class="ltr">33</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">5.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/prep3-story-summary-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="3" data-term="2" data-type="revision">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF</span>
+            <div class="sheet"><div class="t">Top One English</div><div class="bars"><span></span><span></span><span></span></div><div class="r">PREP 3</div></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة نهاية الترم — تالتة إعدادي</h4>
+            <div class="meta">الترم الثاني · مراجعات · <span class="ltr">PDF</span></div>
+            <div class="row"><span class="chip" style="position:static">نموذج</span><a class="dl dl-off" href="#notice">قريباً</a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="1" data-term="1" data-type="guide">
+          <div class="thumb">
+            <span class="pill">PDF · نماذج</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/inc-prep1.jpg" alt="نماذج الدمج — أولى إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>نماذج الدمج — أولى إعدادي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">22</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">1.0 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/prep1-inclusive-models-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="2" data-term="1" data-type="guide">
+          <div class="thumb">
+            <span class="pill">PDF · نماذج</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/inc-prep2.jpg" alt="نماذج الدمج — تانية إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>نماذج الدمج — تانية إعدادي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">25</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">0.8 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/prep2-inclusive-models-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="3" data-term="1" data-type="guide">
+          <div class="thumb">
+            <span class="pill">PDF · نماذج</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/inc-prep3.jpg" alt="نماذج الدمج — تالتة إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>نماذج الدمج — تالتة إعدادي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">21</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">0.8 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/prep3-inclusive-models-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p1" data-term="1" data-type="guide">
+          <div class="thumb">
+            <span class="pill">PDF · نماذج</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/inc-primary1.jpg" alt="نماذج الدمج — أولى ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>نماذج الدمج — أولى ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">19</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">1.0 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/primary1-inclusive-models-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p2" data-term="1" data-type="guide">
+          <div class="thumb">
+            <span class="pill">PDF · نماذج</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/inc-primary2.jpg" alt="نماذج الدمج — تانية ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>نماذج الدمج — تانية ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">17</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">1.7 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/primary2-inclusive-models-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p3" data-term="1" data-type="guide">
+          <div class="thumb">
+            <span class="pill">PDF · نماذج</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/inc-primary3.jpg" alt="نماذج الدمج — تالتة ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>نماذج الدمج — تالتة ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">16</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">0.5 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/primary3-inclusive-models-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p4" data-term="1" data-type="guide">
+          <div class="thumb">
+            <span class="pill">PDF · نماذج</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/inc-primary4.jpg" alt="نماذج الدمج — رابعة ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>نماذج الدمج — رابعة ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">20</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">1.0 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/primary4-inclusive-models-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p5" data-term="1" data-type="guide">
+          <div class="thumb">
+            <span class="pill">PDF · نماذج</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/inc-primary5.jpg" alt="نماذج الدمج — خامسة ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>نماذج الدمج — خامسة ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">22</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">0.8 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/primary5-inclusive-models-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p6" data-term="1" data-type="guide">
+          <div class="thumb">
+            <span class="pill">PDF · نماذج</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/inc-primary6.jpg" alt="نماذج الدمج — سادسة ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>نماذج الدمج — سادسة ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">21</span> صفحة · <span class="ltr">PDF</span> · <span class="ltr">0.7 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/primary6-inclusive-models-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="1" data-term="1" data-type="night">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF · ليلة الامتحان</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/night-prep1.jpg" alt="مراجعة ليلة الامتحان — أولى إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة ليلة الامتحان — أولى إعدادي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">4</span> صفحات · <span class="ltr">PDF</span> · <span class="ltr">0.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/night-revision-prep1-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="2" data-term="1" data-type="night">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF · ليلة الامتحان</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/night-prep2.jpg" alt="مراجعة ليلة الامتحان — تانية إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة ليلة الامتحان — تانية إعدادي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">4</span> صفحات · <span class="ltr">PDF</span> · <span class="ltr">0.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/night-revision-prep2-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="3" data-term="1" data-type="night">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF · ليلة الامتحان</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/night-prep3.jpg" alt="مراجعة ليلة الامتحان — تالتة إعدادي"></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة ليلة الامتحان — تالتة إعدادي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">4</span> صفحات · <span class="ltr">PDF</span> · <span class="ltr">0.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/night-revision-prep3-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p1" data-term="1" data-type="night">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF · ليلة الامتحان</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/night-primary1.jpg" alt="مراجعة ليلة الامتحان — أولى ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة ليلة الامتحان — أولى ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">4</span> صفحات · <span class="ltr">PDF</span> · <span class="ltr">0.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/night-revision-primary1-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p2" data-term="1" data-type="night">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF · ليلة الامتحان</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/night-primary2.jpg" alt="مراجعة ليلة الامتحان — تانية ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة ليلة الامتحان — تانية ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">4</span> صفحات · <span class="ltr">PDF</span> · <span class="ltr">0.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/night-revision-primary2-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p3" data-term="1" data-type="night">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF · ليلة الامتحان</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/night-primary3.jpg" alt="مراجعة ليلة الامتحان — تالتة ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة ليلة الامتحان — تالتة ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">4</span> صفحات · <span class="ltr">PDF</span> · <span class="ltr">0.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/night-revision-primary3-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p4" data-term="1" data-type="night">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF · ليلة الامتحان</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/night-primary4.jpg" alt="مراجعة ليلة الامتحان — رابعة ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة ليلة الامتحان — رابعة ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">4</span> صفحات · <span class="ltr">PDF</span> · <span class="ltr">0.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/night-revision-primary4-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p5" data-term="1" data-type="night">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF · ليلة الامتحان</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/night-primary5.jpg" alt="مراجعة ليلة الامتحان — خامسة ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة ليلة الامتحان — خامسة ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">4</span> صفحات · <span class="ltr">PDF</span> · <span class="ltr">0.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/night-revision-primary5-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+        <div class="file" data-grade="p6" data-term="1" data-type="night">
+          <div class="thumb" style="background:#EAF3F2">
+            <span class="pill">PDF · ليلة الامتحان</span>
+            <div class="sheet cover-sheet"><img src="assets/covers/night-primary6.jpg" alt="مراجعة ليلة الامتحان — سادسة ابتدائي"></div>
+          </div>
+          <div class="body">
+            <h4>مراجعة ليلة الامتحان — سادسة ابتدائي</h4>
+            <div class="meta">حسب مواصفات الوزارة · ترم أول · <span class="ltr">4</span> صفحات · <span class="ltr">PDF</span> · <span class="ltr">0.3 MB</span></div>
+            <div class="row"><span class="chip chip-live" style="position:static">متاح</span><a class="dl" href="files/night-revision-primary6-term1.pdf" download>تحميل <span class="ltr">PDF</span></a></div>
+          </div>
+        </div>
+    </div>
+
+    <div class="empty" id="empty">مفيش ملفات بالفلتر ده. جرّب تختار «كل الصفوف» و«الكل».</div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>مش لاقي الملف اللي محتاجه؟</h2>
+        <p>ابعتلي على واتساب وقوللي الصف والوحدة، وأدلّك على الملف المناسب.</p>
+      </div>
+      <a class="btn btn-primary" href="https://wa.me/201012028150" style="position:relative; z-index:2">اسأل على واتساب</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <div class="brand" style="margin-bottom:16px">
+          <div class="mark">T1E</div>
+          <div class="brand-txt"><div class="top">Top One</div><div class="bot">English</div></div>
+        </div>
+        <p style="font-size:14px; max-width:34ch">سلسلة اللغة الإنجليزية للمرحلتين الابتدائية والإعدادية — إعداد مستر إسلام فايد.</p>
+        <p style="margin-top:14px; font-size:14px"><span class="ltr">+20 101 202 8150</span></p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عنّي</a>
+        <a href="files.html">الملفات</a>
+        <a href="booking.html">احجز حصة</a>
+        <a href="contact.html">تواصل</a>
+      </div>
+      <div>
+        <h4>تابعني</h4>
+        <a href="https://www.youtube.com/@EnglishwithMrIslamFayed">يوتيوب</a>
+        <a href="https://www.facebook.com/Mr.IslamFayedEnglishwise">صفحة <span class="ltr">Englishwise</span></a>
+        <a href="https://www.facebook.com/ifayed2">الحساب الشخصي</a>
+        <a href="https://t.me/MrIslamFayed">تليجرام</a>
+        <a href="https://wa.me/201012028150">واتساب</a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span class="ltr" dir="ltr">© 2026 Top One English — Mr. Islam Fayed</span>
+      <span>جميع الحقوق محفوظة</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/201012028150" aria-label="واتساب">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.39c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.8 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.44-.72-2.9-1.14-4.72-4.13-4.86-4.32-.14-.19-1.15-1.53-1.15-2.92 0-1.39.72-2.07.98-2.35.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.17.01.41-.07.64.49.24.58.81 1.97.88 2.11.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.28.74 1.22 1.6 1.98 1.1.98 2.02 1.28 2.31 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z"/></svg>
+</a>
+<script>
+
+var state = {grade:'all', term:'all', type:'all'};
+var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .file'));
+function apply(){
+  var n = 0;
+  cards.forEach(function(c){
+    var ok = (state.grade==='all' || c.dataset.grade===state.grade)
+          && (state.term==='all'  || c.dataset.term===state.term)
+          && (state.type==='all'  || c.dataset.type===state.type);
+    c.hidden = !ok; if(ok) n++;
+  });
+  document.getElementById('count').textContent = n;
+  document.getElementById('empty').style.display = n ? 'none' : 'block';
+}
+document.querySelectorAll('.fgroup').forEach(function(g){
+  g.addEventListener('click', function(e){
+    var b = e.target.closest('.fchip'); if(!b) return;
+    g.querySelectorAll('.fchip').forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on'); state[g.dataset.key] = b.dataset.val; apply();
+  });
+});
+var q = new URLSearchParams(location.search).get('grade');
+if (q) {
+  var g = document.querySelector('.fgroup[data-key="grade"]');
+  var b = g && g.querySelector('.fchip[data-val="'+q+'"]');
+  if (b) { g.querySelectorAll('.fchip').forEach(function(x){ x.classList.remove('on'); }); b.classList.add('on'); state.grade = q; }
+}
+apply();
+
+</script>
+</body>
+</html>
