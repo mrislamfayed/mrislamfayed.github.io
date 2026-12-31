@@ -322,3 +322,29 @@ footer a:hover{color:var(--coral)}
 
 /* pages that are already a whatsapp flow: no floating button */
 body.no-wa .wa{display:none}
+
+/* ============ hero portrait — photo of Mr. Islam (2026-12-31) ============ */
+.hero-media{position:relative; display:flex; align-items:flex-end; justify-content:center; padding:6px 0 10px}
+.hero-media .blob{display:none}
+.portrait{position:relative; width:74%; margin-inline-start:auto; margin-inline-end:4%;
+  border-radius:999px 999px 24px 24px; overflow:hidden; background:#0A1517;
+  box-shadow:0 26px 54px -24px rgba(11,69,78,.42), 0 10px 22px -14px rgba(11,69,78,.28), inset 0 0 0 1px rgba(15,90,102,.14)}
+.portrait img{width:100%; height:auto; display:block; aspect-ratio:4/5; object-fit:cover; object-position:50% 16%}
+.portrait::after{content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(to top, rgba(11,69,78,.20), rgba(11,69,78,0) 34%)}
+.book-mini{position:absolute; bottom:-14px; inset-inline-start:-2%; width:29%; border-radius:9px; overflow:hidden;
+  background:#fff; transform:rotate(-4deg); border:5px solid #fff;
+  box-shadow:0 18px 34px -12px rgba(11,69,78,.5)}
+.book-mini img{width:100%; height:auto; display:block}
+
+/* about page portrait */
+.about-photo img.about-portrait{width:80%; border-radius:999px 999px 22px 22px;
+  box-shadow:0 26px 54px -24px rgba(11,69,78,.40), 0 10px 22px -14px rgba(11,69,78,.26), inset 0 0 0 1px rgba(15,90,102,.14)}
+.about-photo .blob{display:none}
+
+@media (max-width:960px){
+  .hero-media{padding:0 0 10px}
+  .portrait{width:82%; margin-inline-end:0}
+  .book-mini{width:30%}
+  .about-photo img.about-portrait{width:74%}
+}
